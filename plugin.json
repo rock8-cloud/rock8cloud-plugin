@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rock8cloud",
+  "version": "1.0.0",
+  "description": "Deploy apps on Rock8Cloud, an app hosting cloud in the EU, from its built-in git hosting or from GitHub. Add PostgreSQL, Redis and S3 storage, read build and runtime logs, act on AI code reviews and publish reports as shareable pages.",
+  "author": {
+    "name": "Rock8Cloud",
+    "url": "https://rock8.cloud"
+  },
+  "homepage": "https://rock8.cloud",
+  "repository": "https://github.com/rock8-cloud/rock8cloud-plugin",
+  "license": "MIT",
+  "keywords": ["rock8cloud", "deploy", "hosting", "logs", "pages", "devops"]
+}

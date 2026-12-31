@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rock8cloud": {
+      "type": "http",
+      "url": "https://app.rock8.cloud/mcp"
+    }
+  }
+}

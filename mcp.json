@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "rock8cloud": {
+      "type": "streamable-http",
+      "url": "https://app.rock8.cloud/mcp"
+    }
+  }
+}
